@@ -1,0 +1,1 @@
+This is where we score the tickers based on what we decide to use to measure. The data that was showcased on December 2nd at the Fintech showcase was from ```demo_rank.py``` while we did had another file that scores, we had ran any test on it.

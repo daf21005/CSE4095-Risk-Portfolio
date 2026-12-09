@@ -41,7 +41,7 @@ WIKI_URL = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
 CHECKPOINT_EVERY = 25
 
 COLUMNS = [
-    "ticker", "sector", "price", "flag_pays_dividend",
+    "ticker", "sector", "company_name", "price", "flag_pays_dividend",
     "dividend_rate", "dividend_yield", "five_year_avg_dividend_yield", "payout_ratio",
     "ex_dividend_date", "shares_outstanding", "free_cashflow", "fcf_dividend_coverage",
     "beta", "debt_to_equity", "current_ratio", "governance_overall_risk",
@@ -171,6 +171,7 @@ def build_row(symbol, info, vol, mdd, price_days, error):
     return {
         "ticker": symbol,
         "sector": info.get("sector") or "",
+        "company_name": info.get("longName") or info.get("shortName") or "",
         "price": price,
         "flag_pays_dividend": pays,
         "dividend_rate": rate,

@@ -1,13 +1,14 @@
 # CSE4095 Risk/Dividend Portfolio
  
-This is a project for the course CSE 4095 where we are tasked to create a portfolio based on risk/dividend.
+This is a project for a ___University of Connecticut course, CSE 4095 - Special Topics in Computer Science and Engineering: Cloud and AI development___ where we are tasked to create a portfolio based on risk/dividend. This project is uncomplete, where we are missing an AI agent to read the data to the user. As well as tweaks for the SQL queries. 
  
 The team includes:
 - David F.
 - Dylan M.
 - Diva E.
 - Leonardo W.  
-Don't forget to create an .env file to hold the Gemini API Key and create a virtual environment:
+
+___To use this portfolio approach you must create an .env file to hold the Gemini API Key (AI agent) and create a virtual environment:___
 ```bash
 python3 -m venv venv
 ```
@@ -96,6 +97,3 @@ A missing value is never filled with 0. A stock is scored on the metrics it does
 5. The minimum number of available metrics before a stock can be scored.
 6. Which Gemini model the agent uses (confirm with the professor).
 
-
-
-Hi

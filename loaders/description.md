@@ -1,0 +1,1 @@
+Theirs a lot of file in this directory but in short with these files, they create our tables that will be used to collect and compute the S&P500 data. Some of these were added very recent (November 27th) near the presentation and weren't used to showcase.
